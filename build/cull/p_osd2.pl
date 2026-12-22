@@ -1,0 +1,4 @@
+use strict;
+sub patch { my ($f,$old,$new)=@_; local $/; open(my $h,'<:raw',$f) or die; my $s=<$h>; close $h; my $i=index($s,$old); die "not found in $f: ".substr($old,0,60) if $i<0; die "ambiguous in $f: ".substr($old,0,60) if index($s,$old,$i+1)>=0; substr($s,$i,length($old))=$new; open($h,'>:raw',$f) or die; print $h $s; close $h; }
+patch('psp/downwell/main.c',"extern char gfx_shot_path[128];\n","extern char gfx_shot_path[128];\nextern int gfx_osd_dots; extern unsigned gfx_osd_until;      // gfx_psp.c: squares shown in the corner for a moment after SELECT\n");
+patch('psp/downwell/main.c','    int maxsteps = 3, forced = 0;','    int maxsteps = 2, forced = 0;      // (default 2 steps per picture: on the real console 3 felt too choppy and 1 lets the game slow down in busy rooms; SELECT switches 2 -> 1 -> 3 -> 2)');

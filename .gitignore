@@ -1,0 +1,18 @@
+# Game-owned or game-derived material: never committed (regenerate from your own data.win)
+Downwell/
+dump/
+pack/
+psp/downwell/xmb/
+*.PBP
+*.AT3
+*.bin
+*.wav
+*.ogg
+# Build output and logs: only the helper scripts in build/cull are kept
+build/*
+!build/cull/
+build/cull/*
+!build/cull/*.sh
+!build/cull/*.pl
+!build/cull/*.cfg
+!build/cull/*.c

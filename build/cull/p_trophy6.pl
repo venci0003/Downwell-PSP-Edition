@@ -1,0 +1,3 @@
+use strict;
+sub patch { my ($f,$old,$new)=@_; local $/; open(my $h,'<:raw',$f) or die; my $s=<$h>; close $h; my $i=index($s,$old); die "not found in $f: ".substr($old,0,70) if $i<0; die "ambiguous in $f: ".substr($old,0,70) if index($s,$old,$i+1)>=0; substr($s,$i,length($old))=$new; open($h,'>:raw',$f) or die; print $h $s; close $h; }
+patch('psp/engine/test_linux.c','if (tm >= 0) inst_create(tm, 0, 0, 0, 0); } }','if (tm >= 0) { Inst *mi = inst_create(tm, 0, 0, 0, 0); printf("TROPHY test: created %s (id %d, depth %.0f, visible %d)\n", str_at(G.obj[tm].name), mi->id, (double)mi->depth, mi->visible); } else printf("TROPHY test: no such object\n"); } }');

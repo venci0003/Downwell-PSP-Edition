@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.11)
+project(atractest C)
+add_executable(${PROJECT_NAME} main.c)
+target_compile_options(${PROJECT_NAME} PRIVATE -O2 -G0)
+target_link_libraries(${PROJECT_NAME} PRIVATE pspatrac3 pspaudio pspdebug pspdisplay pspge pspctrl)
+create_pbp_file(TARGET ${PROJECT_NAME} TITLE AtracTest VERSION 01.00)

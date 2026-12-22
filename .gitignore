@@ -18,3 +18,7 @@ build/cull/*
 !build/cull/*.c
 .vscode/
 release/
+# images with third-party marks (kept locally only)
+psp/assets/controls_psp.png
+psp/assets/intro.png
+screenshots/

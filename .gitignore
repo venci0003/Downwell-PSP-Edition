@@ -17,3 +17,4 @@ build/cull/*
 !build/cull/*.cfg
 !build/cull/*.c
 .vscode/
+release/

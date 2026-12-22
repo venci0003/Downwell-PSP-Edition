@@ -9,7 +9,7 @@ No game content is stored here: `Downwell/`, `dump/`, `pack/`, the XMB art/music
 - `tools/` converters (UndertaleModCli scripts) and build scripts (`build_psp.sh`, `build_linux.sh`)
 - `build/cull/` test and analysis scripts for the Linux headless harness
 
-Not affiliated with the game's creators or Sony.
+***Not affiliated with the game's creators or Sony.***
 
 ## Screenshots
 

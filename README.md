@@ -29,4 +29,4 @@ Rendered by the project's headless test renderer (same game code and sideways po
 
 ## Release
 
-`v1.0` (private release, see Releases): `Downwell/EBOOT.PBP` + `Downwell/pack/`. Copy the `Downwell` folder to `ms0:/PSP/GAME/` on a custom-firmware PSP. Hold the PSP sideways (D-pad end down); nub = move, D-pad = jump/shoot, L = pause. The release contains data converted from the owner's copy of the game, so it must stay private.
+`v1.0` : `Downwell/EBOOT.PBP` + `Downwell/pack/`. Copy the `Downwell` folder to `ms0:/PSP/GAME/` on a custom-firmware PSP. Hold the PSP sideways (D-pad end down); nub = move, D-pad = jump/shoot, L = pause.
